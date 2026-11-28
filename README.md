@@ -1,48 +1,31 @@
 ```
 ┌──(franco@github)-[~]
-└─$ ./init_portfolio.sh
-Loading modules...
-[✓] Linux
-[✓] 3D Printing & Electronics
-[✓] Android & Web Development
-
-Portfolio initialized.
-
-┌──(franco@github)-[~]
 └─$ whoami
 Developer · Maker · Computer Science Student
 
-Python · Kotlin · Java · JavaScript · SQL  
-React · Flutter · Linux · Git  
+┌──(franco@github)-[~]
+└─$ cat skills.txt
+Python · Kotlin · Java · JavaScript
+Flutter · React · Linux · Git · SQL
 Arduino · 3D CAD · Vector Design
 
 ┌──(franco@github)-[~]
 └─$ ls projects/
-drwxr-xr-x  tensorprint/        # 3D design & printing (tensorprint.com.ar)
-drwxr-xr-x  android-apps/       # Android apps (Google Play)
-drwxr-xr-x  manim-animations/   # Mathematical animations (Python)
+Atletismo AR      # Android app · Google Play      → [atletismo.ar](https://atletismo.ar)
+talarico.ar       # Personal website               → [talarico.ar](https://talarico.ar)
+tensorprint       # 3D design & printing           → [tensorprint.com.ar](https://tensorprint.com.ar)
 
 ┌──(franco@github)-[~]
-└─$ cat projects/android-apps/README.txt
-4 apps on Google Play
-★ 4.9  Resistor Color Code Calculator
-★ 5.0  Library of Babel - J.L. Borges
-★ 4.8  Glow Grid
-★ 4.4  Brainrot
+└─$ ls apps/
+Atletismo AR  Library of Babel  Resistor Color Code  Glow Grid  Brainrot
 
->> play.google.com/store/apps/dev?id=9074361239959973863
-
-┌──(franco@github)-[~]
-└─$ ls manim-animations/
-fibonacci_spiral.mp4  gauss_sum.mp4  geometric_series.mp4
-pythagorean_theorem.mp4  circle_area.mp4  ...
-
->> youtube.com/@francosalvadortalarico
+>> [Link Apps Google Play](https://play.google.com/store/apps/dev?id=9074361239959973863)
 
 ┌──(franco@github)-[~]
 └─$ cat contact.txt
-email:  franco@talarico.ar
-linkedin: www.linkedin.com/in/talaricofranco
+email:     franco@talarico.ar
+linkedin:  linkedin.com/in/talaricofranco
+web:       talarico.ar
 
 ┌──(franco@github)-[~]
 └─$ █
